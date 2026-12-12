@@ -1,92 +1,41 @@
-# Corrected EPC Interpretation Dashboard
+# NEFA 2.0 — Geometry-Aware Building Energy Assessment Platform
 
-A Streamlit app for thesis analysis of Energy Performance Certificate (EPC) indicators before and after retrofit interventions.
+Academic companion to Ghazaleh Ghanbari's MSc in Engineering for Building Retrofitting, University of Genova (DICCA). An upgrade of the original Corrected EPC Interpretation Dashboard; not official university software or an EPC/APE certification engine.
 
-The app compares:
+## Start locally
 
-- Absolute energy change
-- Area-normalized EPC indicators
-- Denominator-only effects caused by floor-area changes
-- Fixed-reference-area corrected EPC indicators
-- Real performance change versus area-driven indicator bias
-
-## Why this app matters
-
-Standard EPC indicators are often expressed as:
-
-```text
-EPC = E / A
-```
-
-where `E` is annual energy demand and `A` is floor area.
-
-If the floor area changes after an intervention, the EPC value can improve partly because of the changed denominator, not only because the building uses less energy. This app introduces a fixed reference area:
-
-```text
-E_ref = E / A_ref
-```
-
-This makes before/after indicators more comparable and helps explain the denominator problem in retrofit analysis.
-
-## Files
-
-```text
-corrected-epc-streamlit-app/
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-└── .streamlit/
-    └── config.toml
-```
-
-## Run locally
-
-Install the dependencies:
+Python 3.12 or 3.13 recommended. From the extracted repository root:
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+# macOS/Linux: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
-Run the app:
+Open the local URL printed by Streamlit. The existing public deployment is https://corrected-epc-app.streamlit.app/ ; this package has NOT been deployed to it.
+
+Ten modules: overview, La Salle, geometry, EPC calculator, Milan, Manchester, energy/carbon, sensitivity, data/downloads, methodology. Select custom building mode for live calculations; external research pages display precomputed aggregates. No raw administrative EPC datasets are required for app startup. S1 and S2 are alternatives. AreaN is an EPC-area proxy; energy/carbon are calculated or reconstructed, not measured.
+
+## Check the release
 
 ```bash
-streamlit run app.py
+python -m pip install pytest
+python -m pytest -q
+python scripts/smoke_pages.py
 ```
 
-## Upload to GitHub
+The actual Streamlit AppTest suite runs when Streamlit is installed. The release environment could not install Streamlit (DNS/network blocked). The pure numerical tests and a stand-in UI smoke run passed. Do not treat the latter as a browser test. See VALIDATION_REPORT.md.
 
-Create a new empty repository on GitHub, then run these commands from inside the project folder:
+## Reproduce the research offline
 
-```bash
-git init
-git add .
-git commit -m "Initial commit: corrected EPC Streamlit app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git
-git push -u origin main
-```
+Keep the original archives and workbooks in a local directory outside the public repository. Install `requirements-research.txt` locally. See DATA_SOURCES.md for file names, URLs and commands. The research scripts are not invoked by Streamlit. Do not commit generated record-level files or raw archives.
 
-Replace `YOUR-USERNAME` and `YOUR-REPOSITORY-NAME` with your real GitHub username and repository name.
+## Update the existing GitHub repository
 
-## Deploy on Streamlit Community Cloud
+See DEPLOYMENT_GUIDE.md. Keep the existing branch and `app.py` entry point to retain the deployment URL; no account changes have been performed. Preserve `.streamlit/secrets.toml` outside version control.
 
-1. Push this project to GitHub.
-2. Go to Streamlit Community Cloud.
-3. Select **New app**.
-4. Choose your GitHub repository.
-5. Set the main file path to:
+## Thesis integration
 
-```text
-app.py
-```
-
-6. Click **Deploy**.
-
-## Thesis wording
-
-A corrected area-normalized indicator was developed using a fixed reference area to eliminate distortions caused by changes in floor area during retrofit interventions. This allows the real energy reduction to be separated from apparent improvements caused by denominator variation.
-
-## Disclaimer
-
-This tool is a simplified academic support dashboard. It does not replace official EPC/APE or TerMus BIM calculations.
+`docs/Thesis_NEFA_Subsection.tex` is ready to adapt in the original digital-tool subsection, after actual deployment. `docs/architecture.svg` and `.png` document the application architecture, not a screenshot. The original source is preserved in `docs/original_app.py.txt`. The full bibliography is provided as supplied; no new publication metadata audit has been performed.

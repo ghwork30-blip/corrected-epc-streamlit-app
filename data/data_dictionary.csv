@@ -1,0 +1,21 @@
+dataset,field,interpretation,unit,documentation
+Milan,SUPERF_UTILE_RISCALDATA,Useful heated area,m2,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,VOLUME_LORDO_RISCALDATO,Gross heated volume,m3,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,SUPERFICIE_DISPERDENTE,Heat-loss surface,m2,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,RAPPORTO_SV,Reported surface/volume ratio,1/m,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,EP_H_ND,Useful thermal heating intensity,kWh/m2/year,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,EP_GL_NREN,Non-renewable primary-energy intensity,kWh/m2/year,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,EP_GL_REN,Renewable primary-energy intensity,kWh/m2/year,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,EMISSIONI_CO2,Modelled building CO2-equivalent intensity,kgCO2e/m2/year,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,ANNO_COSTRUZIONE,Reported year or construction period,string/band,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,CI_TIPO_IMPIANTO_1,First recorded winter heating generator type,category,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Milan,INTERO_EDIFICIO; UNITA_IMMOBILIARE,Assessed building/unit scope flags,Boolean,Regione Lombardia bilingual CENED field dictionary and DS623 schema
+Manchester,uprn,Unique Property Reference Number,identifier,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,inspection_date; lodgement_date,Assessment and registration dates,date,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,report_type,"Numeric assessment type code, 2 used as RdSAP proxy; exact release codebook unresolved",code,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,total_floor_area,Reported reference floor area,m2,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,energy_consumption_current,Reported standardized primary-energy intensity,kWh/m2/year,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,co2_emissions_current,Modelled annual CO2 emissions,tonnes/year,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,current_energy_efficiency,Reported efficiency score; not Italian APE class,points,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,property_type; built_form; main_fuel; mainheat_description; walls_description; roof_description; windows_description; floor_description; hotwater_description; mainheatcont_description; glazed_type,Reported classification/technical descriptors; stability not physical validation,category/text,UK EPC metric guidance and data legislation; release codebook not independently obtained
+Manchester,number_habitable_rooms,Reported habitable rooms,count,UK EPC metric guidance and data legislation; release codebook not independently obtained

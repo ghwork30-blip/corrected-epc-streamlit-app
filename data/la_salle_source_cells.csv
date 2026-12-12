@@ -1,0 +1,37 @@
+file,sheet,cell,label,code,unit,value
+before-intervension.xlsx,Sheet1,D5,Superficie netta calpestabile,AreaN,m²,137.49
+before-intervension.xlsx,Sheet1,D8,Volume netto,VlmN,m³,304.4
+before-intervension.xlsx,Sheet1,D11,Superficie lorda disperdente,SprfL,m²,303.07
+before-intervension.xlsx,Sheet1,D19,Fabbisogno di energia elettrica prelevata dalla rete,Qx_rete,kWh,490.56
+before-intervension.xlsx,Sheet1,D39,Indice di prestazione energetica globale non rinnovabile,"EPgl,nren",kWh/m²anno,252.4531
+before-intervension.xlsx,Sheet1,D40,Indice di prestazione energetica globale totale,EPgl,kWh/m²anno,254.13
+before-intervension.xlsx,Sheet1,D42,Indice di prestazione termica utile per riscaldamento,"EPh,nd",kWh/m²anno,158.2169
+before-intervension.xlsx,Sheet1,D181,Fabbisogno di energia termica utile per riscaldamento (solo involucro),"Qh,nd",kWh,21752.93
+before-intervension.xlsx,Sheet1,D184,Fabbisogno di energia primaria totale per riscaldamento,QPh,kWh,31252.51
+before-intervension.xlsx,Sheet1,D225,Fabbisogno di energia primaria totale per acqua calda sanitaria,QPw,kWh,3687.33
+before-intervension.xlsx,Sheet1,D186,Emissioni di CO2 per unità di superficie,CO2,kgCO2/m² anno,42.591
+before-intervension.xlsx,Sheet1,D227,Emissioni di CO2 per unità di superficie,CO2,kgCO2/m² anno,4.991
+after1st-intervension.xlsx,Sheet1,D5,Superficie netta calpestabile,AreaN,m²,141.2
+after1st-intervension.xlsx,Sheet1,D8,Volume netto,VlmN,m³,417.39
+after1st-intervension.xlsx,Sheet1,D11,Superficie lorda disperdente,SprfL,m²,448.72
+after1st-intervension.xlsx,Sheet1,D19,Fabbisogno di energia elettrica prelevata dalla rete,Qx_rete,kWh,646.51
+after1st-intervension.xlsx,Sheet1,D39,Indice di prestazione energetica globale non rinnovabile,"EPgl,nren",kWh/m²anno,8.9282
+after1st-intervension.xlsx,Sheet1,D40,Indice di prestazione energetica globale totale,EPgl,kWh/m²anno,91.8913
+after1st-intervension.xlsx,Sheet1,D42,Indice di prestazione termica utile per riscaldamento,"EPh,nd",kWh/m²anno,50.151
+after1st-intervension.xlsx,Sheet1,D192,Fabbisogno di energia termica utile per riscaldamento (solo involucro),"Qh,nd",kWh,7081.55
+after1st-intervension.xlsx,Sheet1,D195,Fabbisogno di energia primaria totale per riscaldamento,QPh,kWh,10265.14
+after1st-intervension.xlsx,Sheet1,D236,Fabbisogno di energia primaria totale per acqua calda sanitaria,QPw,kWh,2710.34
+after1st-intervension.xlsx,Sheet1,D197,Emissioni di CO2 per unità di superficie,CO2,kgCO2/m² anno,1.759
+after1st-intervension.xlsx,Sheet1,D238,Emissioni di CO2 per unità di superficie,CO2,kgCO2/m² anno,0.225
+afetr2nd-intervension.xlsx,Sheet1,D5,Superficie netta calpestabile,AreaN,m²,138.72
+afetr2nd-intervension.xlsx,Sheet1,D8,Volume netto,VlmN,m³,389.53
+afetr2nd-intervension.xlsx,Sheet1,D11,Superficie lorda disperdente,SprfL,m²,420.61
+afetr2nd-intervension.xlsx,Sheet1,D19,Fabbisogno di energia elettrica prelevata dalla rete,Qx_rete,kWh,613.31
+afetr2nd-intervension.xlsx,Sheet1,D39,Indice di prestazione energetica globale non rinnovabile,"EPgl,nren",kWh/m²anno,8.6215
+afetr2nd-intervension.xlsx,Sheet1,D40,Indice di prestazione energetica globale totale,EPgl,kWh/m²anno,90.9296
+afetr2nd-intervension.xlsx,Sheet1,D42,Indice di prestazione termica utile per riscaldamento,"EPh,nd",kWh/m²anno,49.3386
+afetr2nd-intervension.xlsx,Sheet1,D190,Fabbisogno di energia termica utile per riscaldamento (solo involucro),"Qh,nd",kWh,6844.15
+afetr2nd-intervension.xlsx,Sheet1,D193,Fabbisogno di energia primaria totale per riscaldamento,QPh,kWh,9944.95
+afetr2nd-intervension.xlsx,Sheet1,D234,Fabbisogno di energia primaria totale per acqua calda sanitaria,QPw,kWh,2668.62
+afetr2nd-intervension.xlsx,Sheet1,D195,Emissioni di CO2 per unità di superficie,CO2,kgCO2/m² anno,1.697
+afetr2nd-intervension.xlsx,Sheet1,D236,Emissioni di CO2 per unità di superficie,CO2,kgCO2/m² anno,0.218

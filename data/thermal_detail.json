@@ -1,0 +1,79 @@
+{
+  "milan": [
+    {
+      "class": "high H / high I",
+      "n": 144201,
+      "EP_GL_REN_n": 144201,
+      "EP_GL_REN_median": 3.23,
+      "EMISSIONI_CO2_n": 144199,
+      "EMISSIONI_CO2_median": 43.47
+    },
+    {
+      "class": "high H / low I",
+      "n": 26963,
+      "EP_GL_REN_n": 26963,
+      "EP_GL_REN_median": 2.15,
+      "EMISSIONI_CO2_n": 26959,
+      "EMISSIONI_CO2_median": 26.59
+    },
+    {
+      "class": "low H / high I",
+      "n": 26947,
+      "EP_GL_REN_n": 26947,
+      "EP_GL_REN_median": 11.89,
+      "EMISSIONI_CO2_n": 26947,
+      "EMISSIONI_CO2_median": 36.1
+    },
+    {
+      "class": "low H / low I",
+      "n": 144222,
+      "EP_GL_REN_n": 144222,
+      "EP_GL_REN_median": 8.59,
+      "EMISSIONI_CO2_n": 144214,
+      "EMISSIONI_CO2_median": 20.28
+    }
+  ],
+  "case_study": [
+    {
+      "file": "before-intervension.xlsx",
+      "area_D5": 137.49,
+      "heating_intensity_D42": 158.2169,
+      "nren_D39": 252.4531,
+      "heat_loss_surface_D11": 303.07,
+      "net_volume_D8": 304.4,
+      "gross_volume_D9": 528.62,
+      "gross_volume_D9_label": "Volume lordo",
+      "reported_form_ratio_D13": 0.5733,
+      "reconstructed_form_ratio_D11_D9": 0.573322991941281
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "area_D5": 141.2,
+      "heating_intensity_D42": 50.151,
+      "nren_D39": 8.9282,
+      "heat_loss_surface_D11": 448.72,
+      "net_volume_D8": 417.39,
+      "gross_volume_D9": 738.2,
+      "gross_volume_D9_label": "Volume lordo",
+      "reported_form_ratio_D13": 0.6079,
+      "reconstructed_form_ratio_D11_D9": 0.6078569493362233
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "area_D5": 138.72,
+      "heating_intensity_D42": 49.3386,
+      "nren_D39": 8.6215,
+      "heat_loss_surface_D11": 420.61,
+      "net_volume_D8": 389.53,
+      "gross_volume_D9": 686.7,
+      "gross_volume_D9_label": "Volume lordo",
+      "reported_form_ratio_D13": 0.6125,
+      "reconstructed_form_ratio_D11_D9": 0.6125091014999272
+    }
+  ],
+  "n": 342333,
+  "medians": [
+    76.95,
+    151.63
+  ]
+}

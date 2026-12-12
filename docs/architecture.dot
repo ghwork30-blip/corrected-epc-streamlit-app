@@ -1,0 +1,13 @@
+digraph NEFA {
+ graph [rankdir=TB,bgcolor="white",pad=.2,nodesep=.35,ranksep=.5,label="NEFA 2.0 | Scientific data and application architecture",labelloc=t,fontname="DejaVu Sans",fontsize=19];
+ node [shape=box,style="rounded,filled",fillcolor="#EFF4F6",color="#315D80",fontname="DejaVu Sans",fontsize=11,margin=".18,.12"];
+ edge [color="#547184",fontname="DejaVu Sans",fontsize=9];
+ {rank=same; lasalle[label="La Salle TerMus\n3 source workbooks"]; milan[label="Milan DS623\nraw ZIP (local only)"]; man[label="Manchester EPC\nraw ZIP (local only)"];}
+ prep[label="Offline research scripts\nScreening, matching, verification, SHA-256",fillcolor="#DCE8EF"];
+ data[label="Public aggregate data + scientific figures\nCSV / JSON / PNG / PDF\nNo raw address-level records",fillcolor="#D6ECE9"];
+ user[label="User-defined geometry, energy,\ncarbon and reference area"];
+ calc[label="Pure NEFA calculation engine\nValidated formulas and unit tests",fillcolor="#D6ECE9"];
+ app[label="Streamlit app.py\n10 navigation modules",fillcolor="#DCE8EF"];
+ {rank=same; out[label="Scientific tables and charts\nCSV / JSON / PNG / PDF downloads"]; meth[label="Methodology, provenance\nand limitations"];}
+ lasalle->prep; milan->prep; man->prep; prep->data; data->app; user->calc; calc->app; app->out; app->meth;
+}

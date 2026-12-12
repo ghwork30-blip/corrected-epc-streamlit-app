@@ -1,0 +1,64 @@
+quantity,reference,recomputed,source,method,tolerance,status
+Manchester n,77978,77978,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester improvers,59598,59598,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester increase,3784,3784,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester increase_pct,6.349206349206349,6.349206349206349,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester same,7,7,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester discordant,350442297,350442297,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester eligible,1775778144,1775778144,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester rate,19.73457653953421,19.73457653953421,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester fixed,13.418997345199896,13.418997345199896,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester equal,14.47111734471263,14.47111734471263,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester k,9933,9933,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester optimum,208608957.0,208608957.0,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester best,171202719.0,171202719.0,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester worst,171195816.0,171195816.0,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester loss_min,17.931271282852922,17.931271282852922,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester loss_max,17.934580344984898,17.934580344984898,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester overlap,6109,6109,"Manchester ZIP, 93 fields",Frozen matching; rank and selection,1e-06,PASS
+Manchester carbon n,59598,59598,Manchester ZIP,Common positive-intensity cohort and carbon screen,1e-06,PASS
+Manchester carbon k,9933,9933,Manchester ZIP,Common positive-intensity cohort and carbon screen,1e-06,PASS
+Manchester carbon carbon_opt,34788.5,34788.5,Manchester ZIP,Common positive-intensity cohort and carbon screen,1e-06,PASS
+Manchester carbon energy_priority,33967.3,33967.3,Manchester ZIP,Common positive-intensity cohort and carbon screen,1e-06,PASS
+Manchester carbon intensity_priority,28889.9,28889.9,Manchester ZIP,Common positive-intensity cohort and carbon screen,1e-06,PASS
+Manchester carbon rank_rate,8.593456070332381,8.593456070332381,Manchester ZIP,Common positive-intensity cohort and carbon screen,1e-06,PASS
+Manchester carbon spearman,0.9394727008831899,0.9394727008831899,Manchester ZIP,Common positive-intensity cohort and carbon screen,1e-06,PASS
+Milan raw,402823,402823,Milan ZIP,Residential/MILANO and numeric filters,1e-08,PASS
+Milan residential,343223,343223,Milan ZIP,Residential/MILANO and numeric filters,1e-08,PASS
+Milan screened,342333,342333,Milan ZIP,Residential/MILANO and numeric filters,1e-08,PASS
+Milan median_area,59.6,59.6,Milan ZIP,Residential/MILANO and numeric filters,1e-08,PASS
+Milan median_I,151.63,151.63,Milan ZIP,Residential/MILANO and numeric filters,1e-08,PASS
+Milan median_annual,8981.39,8981.391899999999,Milan ZIP,Residential/MILANO and numeric filters,0.005,PASS
+Milan major_flag,15462,15462,Milan ZIP,Residential/MILANO and numeric filters,1e-08,PASS
+Milan energy_flag,19902,19902,Milan ZIP,Residential/MILANO and numeric filters,1e-08,PASS
+La Salle S0 area,137.49,137.49,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S0 volume,304.4,304.4,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S0 heating,21752.93,21752.93,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S0 intensity,252.4531,252.4531,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S0 primary,34939.84,34939.84,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S0 annual_nren,34709.776719,34709.776719,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S0 carbon,6542.049180000001,6542.049180000001,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S1 area,141.2,141.2,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S1 volume,417.39,417.39,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S1 heating,7081.55,7081.55,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S1 intensity,8.9282,8.9282,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S1 primary,12975.48,12975.48,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S1 annual_nren,1260.66184,1260.66184,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S1 carbon,280.1408,280.14079999999996,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S2 area,138.72,138.72,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S2 volume,389.53,389.53,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S2 heating,6844.15,6844.15,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S2 intensity,8.6215,8.6215,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S2 primary,12613.57,12613.57,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S2 annual_nren,1195.97448,1195.9744799999999,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S2 carbon,265.6488,265.6488,"Original XLSX, Sheet1",Source cell or stated product/sum,1e-07,PASS
+La Salle S0 form ratio,0.5733,0.573322991941281,before-intervension.xlsx Sheet1 D11/D9 vs D13,Gross heat-loss surface/gross volume,0.0001,PASS
+La Salle S1 form ratio,0.6079,0.6078569493362233,after1st-intervension.xlsx Sheet1 D11/D9 vs D13,Gross heat-loss surface/gross volume,0.0001,PASS
+La Salle S2 form ratio,0.6125,0.6125091014999272,afetr2nd-intervension.xlsx Sheet1 D11/D9 vs D13,Gross heat-loss surface/gross volume,0.0001,PASS
+Milan category sum,342333,342333,Milan ZIP,Mutually exclusive median groups,1e-08,PASS
+Manchester repeatability count >10%,74,74.0,Manchester ZIP,"Main near-stable pairs, threshold >10%",1e-08,PASS
+Manchester main quadrant sum,77978,77978,Manchester ZIP,Mutually exclusive groups,1e-08,PASS
+Minimax objective eps=0,0.0,0.0,Manchester ZIP,Exact threshold enumeration,1e-05,PASS
+Minimax objective eps=0.02,1251220.4799999893,1251220.4799999893,Manchester ZIP,Exact threshold enumeration,1e-05,PASS
+Minimax objective eps=0.05,7744123.00000003,7744123.00000003,Manchester ZIP,Exact threshold enumeration,1e-05,PASS
+Minimax objective eps=0.1,30315782.700000018,30315782.700000018,Manchester ZIP,Exact threshold enumeration,1e-05,PASS

@@ -1,0 +1,4 @@
+scenario,name,area,net_volume,gross_volume,surface,reported_sv,sv,heating,heating_index,primary,epgl,annual_nren,carbon,carbon_intensity,grid_import,energy_class,source
+S0,Existing building,137.49,304.4,528.62,303.07,0.5733,0.573322991941281,21752.93,158.2169,34939.84,252.4531,34709.776719,6542.049180000001,47.582,490.56,G,before-intervension.xlsx
+S1,Mineral Wool + EPS,141.2,417.39,738.2,448.72,0.6079,0.6078569493362233,7081.55,50.151,12975.48,8.9282,1260.66184,280.14079999999996,1.9839999999999998,646.51,A4,after1st-intervension.xlsx
+S2,Aerogel,138.72,389.53,686.7,420.61,0.6125,0.6125091014999272,6844.15,49.3386,12613.57,8.6215,1195.9744799999999,265.6488,1.915,613.31,A4,afetr2nd-intervension.xlsx

@@ -1,0 +1,18 @@
+% Insert in the digital-tool subsection of the existing thesis after deployment
+% and verification of the public app. Retain the existing label if present.
+\subsection{NEFA Digital Assessment Tool}
+\label{sec:nefa_digital_platform}
+
+The Normalized Energy and Floor-Area (NEFA) framework is implemented in a Python-based Streamlit application designed to complement the interpretation of calculated and reported building energy-performance indicators. The application distinguishes annual energy quantities, conventional area-normalized indicators and supplementary fixed-reference-area quantities. For comparable annual energy quantities $E_0$ and $E_1$ and positive reference areas $A_0$ and $A_1$, it evaluates the annual reduction $S=1-E_1/E_0$, the intensity reduction $r=1-(E_1/A_1)/(E_0/A_0)$ and the relative area variation $g=A_1/A_0-1$. These quantities satisfy $S=r-g+rg$ when the baseline is positive. Percentage changes with a zero baseline are undefined; absolute changes remain available.
+
+The La Salle module presents the original building and the two alternative retrofit configurations, Mineral Wool + EPS and Aerogel, using the original TerMus export values and clearly identified reconstructed quantities. The geometry module evaluates floor area, net and gross volume and heat-loss surface, including the surface-to-gross-volume ratio. A common reference area $A_{\mathrm{ref}}$ permits supplementary comparisons through $I_{\mathrm{ref}}=E/A_{\mathrm{ref}}$. These calculations do not modify the official APE indicators. The net usable floor area is a reference-area proxy whose correspondence with the signed APE denominator requires confirmation.
+
+Separate Milan and Manchester modules present precomputed aggregate findings from the external empirical analyses in Chapter~\ref{ch:external_epc}. The Milan module provides contextual distributions of compactness, useful heating intensity and non-renewable primary-energy intensity. The Manchester module presents property-level matched assessment summaries, annual--intensity disagreement and short-interval consistency under explicitly stated screening criteria. Stable reported characteristics do not establish physical building stability, and the two national indicator definitions are not pooled. Interactive user-defined calculations and deterministic sensitivity scenarios are distinguished from the precomputed administrative-data summaries.
+
+The software includes reproducible research scripts, input and output definitions, source fingerprints, automated numerical tests, and downloadable tables and figures. The deployed application is intended as an academic interpretation tool, not a certified simulation or regulatory assessment engine. Calculated and reconstructed quantities are not measured operational energy or carbon; the tool does not replace accredited assessors, TerMus, signed APE certificates or monitored operation.
+
+% Uncomment only once the upgraded application has been deployed and checked:
+% \begin{center}
+% \url{https://corrected-epc-app.streamlit.app/}
+% \end{center}
+% Add a genuine screenshot captured from the running deployment if required.

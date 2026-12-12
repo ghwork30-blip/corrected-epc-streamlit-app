@@ -1,0 +1,44 @@
+{
+  "release": "NEFA 2.0.0",
+  "snapshot": "December 2026 thesis extension",
+  "scope": "Static aggregates, no raw property-level data.",
+  "sources": {
+    "EPC archives": {
+      "ds623_database_cened2__certifi_xzax-ddqm_csv.zip": {
+        "rows": 402823,
+        "columns": 196,
+        "sha256_csv": "098fe6286d0a6c425935c1f0fb56783f5d3656d42e4c88bd7745d37b4e63ad60",
+        "bytes": 306859314,
+        "malformed": 0,
+        "crc_pass": true,
+        "sha256_archive": "20fb65ee947de75e66ed0d25de1a3dbdc020ad10824df532592aa83f95be6a04"
+      },
+      "8f5c7f6d-3bb8-456d-a8d0-161e9847444e.zip": {
+        "rows": 349726,
+        "columns": 93,
+        "sha256_csv": "ebfdd4d2a01d9ca7e7019748abd158fa16162b58c6ef87024f0af01aaeb2ec12",
+        "bytes": 371623114,
+        "malformed": 0,
+        "crc_pass": true,
+        "sha256_archive": "cba5d59c8a5fd1abb858912f38aa65e1b564a2486e5e13f74d46db5644d5fe62"
+      }
+    },
+    "La Salle workbooks": {
+      "before-intervension.xlsx": "159baba05c287c9530a2d8e2527dcd8fcaedc00ced5fc625e831557ee1abb696",
+      "after1st-intervension.xlsx": "9a89665d7686878b202cd11bda3ca4b0122c12c06d4c9e92b5d87e002cddf1e4",
+      "afetr2nd-intervension.xlsx": "5e2b2f0c132ca2d63b1e17f7d8da37c0d53556f7d329f3b140e26084fc48ee55"
+    },
+    "original_app_zip_sha256": "654a5e893b0822e877f91aa5f58b693df547aeda27fcd3113da52c75511c2e2d",
+    "thesis_zip_sha256": "a4a230914a251cb6e4330f0bc2afd303533a8fcc5f401a2b84f166e29e4c0063"
+  },
+  "verification": {
+    "new_raw_rerun": "Milan base, geometry, heating classes, Manchester base, carbon, ranking, repeatability; 309 matching numeric leaves and exact text/hash checks",
+    "workbook": "42 cached source-cell values matched, all 3 workbook hashes matched prior registry",
+    "thermal_descriptors_rechecked": true,
+    "archived_previous_results": [
+      "1000-replicate bootstrap",
+      "extended sensitivity and minimax outputs"
+    ],
+    "limitations": "No signed APE or monitored consumption; source field dictionaries retained; no new publication metadata audit."
+  }
+}
