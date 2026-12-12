@@ -1,0 +1,44 @@
+{
+  "source_cells_checked": 36,
+  "max_numeric_discrepancy": 0.0,
+  "la_salle": [
+    {
+      "scenario": 0,
+      "area": 137.49,
+      "volume": 304.4,
+      "heating": 21752.93,
+      "intensity": 252.4531,
+      "primary": 34939.84,
+      "annual_nren": 34709.776719,
+      "carbon": 6542.049180000001
+    },
+    {
+      "scenario": 1,
+      "area": 141.2,
+      "volume": 417.39,
+      "heating": 7081.55,
+      "intensity": 8.9282,
+      "primary": 12975.48,
+      "annual_nren": 1260.66184,
+      "carbon": 280.14079999999996
+    },
+    {
+      "scenario": 2,
+      "area": 138.72,
+      "volume": 389.53,
+      "heating": 6844.15,
+      "intensity": 8.6215,
+      "primary": 12613.57,
+      "annual_nren": 1195.9744799999999,
+      "carbon": 265.6488
+    }
+  ],
+  "ranking_brute_force_tests": 50,
+  "minimax_exhaustive_tests": 100,
+  "synthetic_grid_tests": "passed",
+  "file_sha256": {
+    "afetr2nd-intervension.xlsx": "5e2b2f0c132ca2d63b1e17f7d8da37c0d53556f7d329f3b140e26084fc48ee55",
+    "before-intervension.xlsx": "159baba05c287c9530a2d8e2527dcd8fcaedc00ced5fc625e831557ee1abb696",
+    "after1st-intervension.xlsx": "9a89665d7686878b202cd11bda3ca4b0122c12c06d4c9e92b5d87e002cddf1e4"
+  }
+}

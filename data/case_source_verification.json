@@ -1,0 +1,263 @@
+{
+  "checks": [
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D5",
+      "value": 137.49,
+      "expected": 137.49
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D8",
+      "value": 304.4,
+      "expected": 304.4
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D11",
+      "value": 303.07,
+      "expected": 303.07
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D19",
+      "value": 490.56,
+      "expected": 490.56
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D39",
+      "value": 252.4531,
+      "expected": 252.4531
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D40",
+      "value": 254.13,
+      "expected": 254.13
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D42",
+      "value": 158.2169,
+      "expected": 158.2169
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D181",
+      "value": 21752.93,
+      "expected": 21752.93
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D184",
+      "value": 31252.51,
+      "expected": 31252.51
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D225",
+      "value": 3687.33,
+      "expected": 3687.33
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D186",
+      "value": 42.591,
+      "expected": 42.591
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D227",
+      "value": 4.991,
+      "expected": 4.991
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D9",
+      "value": 528.62,
+      "expected": 528.62
+    },
+    {
+      "file": "before-intervension.xlsx",
+      "cell": "D13",
+      "value": 0.5733,
+      "expected": 0.5733
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D5",
+      "value": 141.2,
+      "expected": 141.2
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D8",
+      "value": 417.39,
+      "expected": 417.39
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D11",
+      "value": 448.72,
+      "expected": 448.72
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D19",
+      "value": 646.51,
+      "expected": 646.51
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D39",
+      "value": 8.9282,
+      "expected": 8.9282
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D40",
+      "value": 91.8913,
+      "expected": 91.8913
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D42",
+      "value": 50.151,
+      "expected": 50.151
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D192",
+      "value": 7081.55,
+      "expected": 7081.55
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D195",
+      "value": 10265.14,
+      "expected": 10265.14
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D236",
+      "value": 2710.34,
+      "expected": 2710.34
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D197",
+      "value": 1.759,
+      "expected": 1.759
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D238",
+      "value": 0.225,
+      "expected": 0.225
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D9",
+      "value": 738.2,
+      "expected": 738.2
+    },
+    {
+      "file": "after1st-intervension.xlsx",
+      "cell": "D13",
+      "value": 0.6079,
+      "expected": 0.6079
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D5",
+      "value": 138.72,
+      "expected": 138.72
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D8",
+      "value": 389.53,
+      "expected": 389.53
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D11",
+      "value": 420.61,
+      "expected": 420.61
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D19",
+      "value": 613.31,
+      "expected": 613.31
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D39",
+      "value": 8.6215,
+      "expected": 8.6215
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D40",
+      "value": 90.9296,
+      "expected": 90.9296
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D42",
+      "value": 49.3386,
+      "expected": 49.3386
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D190",
+      "value": 6844.15,
+      "expected": 6844.15
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D193",
+      "value": 9944.95,
+      "expected": 9944.95
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D234",
+      "value": 2668.62,
+      "expected": 2668.62
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D195",
+      "value": 1.697,
+      "expected": 1.697
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D236",
+      "value": 0.218,
+      "expected": 0.218
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D9",
+      "value": 686.7,
+      "expected": 686.7
+    },
+    {
+      "file": "afetr2nd-intervension.xlsx",
+      "cell": "D13",
+      "value": 0.6125,
+      "expected": 0.6125
+    }
+  ],
+  "sha256": {
+    "before-intervension.xlsx": "159baba05c287c9530a2d8e2527dcd8fcaedc00ced5fc625e831557ee1abb696",
+    "after1st-intervension.xlsx": "9a89665d7686878b202cd11bda3ca4b0122c12c06d4c9e92b5d87e002cddf1e4",
+    "afetr2nd-intervension.xlsx": "5e2b2f0c132ca2d63b1e17f7d8da37c0d53556f7d329f3b140e26084fc48ee55"
+  },
+  "energy_class_source": "Thesis scenario labels; not independently certified by signed APE",
+  "note": "AreaN proxy; carbon reconstructed from heating + DHW intensity; cached numerical exports."
+}
