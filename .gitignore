@@ -26,22 +26,3 @@ Thumbs.db
 *.csv
 *.xlsx
 *.zip
-
-# Public aggregate data only: explicit allow-list for the packaged CSVs
-!data/la_salle_verified.csv
-!data/la_salle_source_cells.csv
-!data/geometry_bins.csv
-!data/heating_classes.csv
-!data/heating_additional_descriptors.csv
-!data/repeatability.csv
-!data/recomputed_sensitivity.csv
-!data/recomputed_area_bands.csv
-!data/recomputed_minimax.csv
-!data/verification_matrix.csv
-!data/data_dictionary.csv
-.pytest_cache/
-raw/
-research/Focused_EPC/*.csv
-research/NEFA_external/*.csv
-!data/la_salle_nzeb.csv
-!data/la_salle_pv.csv
