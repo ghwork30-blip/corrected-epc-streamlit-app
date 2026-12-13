@@ -1,13 +1,21 @@
-# Data and source provenance — V3
+# Source data and research reproduction
 
-| Source | Active role |
-| --- | --- |
-| `before intervent.xlsx`, `first mat intervent.xlsx`, `2nd mat intervent.xlsx` | Original cached TerMus outputs used by the corrected thesis. 105 numeric source cells extracted. The source-cell trace identifies file, sheet, cell and value. |
-| `Manchester.zip` | 349,726 records, 93 fields; 77,978 matched properties; principal results reconstructed from the full archive. |
-| `Milan.zip` | 402,823 records, 196 fields; 342,333 numerically screened and 342,182 geometry-screened records. |
-| Independent reproduction logs | Grouped Milan regression, Manchester counterfactual, property bootstrap, alternative screening and interval-regret results. |
-| Supplied V2 aggregates | Some additional descriptors and archived figures, retained separately; not all historical descriptors were independently rerun. |
+Public data in this repository are aggregate tables, research figures and a three-scenario case-study extract. `data/provenance.json` records SHA-256 for the original application, thesis package, workbooks, EPC archives and their CSV members. `data/case_source_verification.json` lists 42 checked workbook cells. No address-level EPC data, UPRNs, raw ZIP/CSV or native models are bundled.
 
-Use [Milan DS623](https://dati.comune.milano.it/dataset/bad3edcf-18ca-49af-9396-1422f70d3f68) and [England and Wales EPC data](https://get-energy-performance-data.communities.gov.uk/) for official dataset access. The files used in the thesis are fixed snapshots, not the latest live register. The provided reproduction log contains the SHA-256 fingerprints of their CSV members. The archive members were read fully with CRC checks during the earlier reproduction; no full strict field-count audit is claimed.
+Original local inputs (names used by the research scripts):
 
-No raw address-level or property-level records, XLSX files, native TerMus projects, or credentials are distributed in this release. New aggregate source-cell trace contains numeric outputs only. The original workbook hashes are recorded in `data/case_source_verification.json`. The source files are not included. Historical V2 values are not active UI results.
+- `before-intervension.xlsx`, `after1st-intervension.xlsx`, `afetr2nd-intervension.xlsx` — original TerMus export workbooks. Class G/A4/A4 is thesis-reported; signed APEs were not supplied.
+- `ds623_database_cened2__certifi_xzax-ddqm_csv.zip` — Comune di Milano DS623, https://dati.comune.milano.it/dataset/bad3edcf-18ca-49af-9396-1422f70d3f68
+- `8f5c7f6d-3bb8-456d-a8d0-161e9847444e.zip` — domestic EPC data, Manchester E08000003, https://get-energy-performance-data.communities.gov.uk/
+
+A fresh download may differ; compare hashes before expecting exact reproduction. Source licensing/terms apply. Do not commit raw property records or generated record-level portfolio files. The app does not fetch these endpoints at runtime.
+
+```bash
+python -m pip install -r requirements-research.txt
+python scripts/prepare_lasalle.py /path/to/original-inputs --out /path/to/local-case-output
+python research/Focused_EPC/analyze.py /path/to/original-inputs
+python research/Focused_EPC/thermal_detail.py /path/to/original-inputs
+python scripts/verify_release.py research/Focused_EPC/results.json
+```
+
+The archived focused analysis writes outputs under `research/Focused_EPC` and figures under `Figures/NEFA_focused`. The full script also executes the 1,000-replicate bootstrap. The release rerun skipped that final bootstrap line and compared all other output values with the archived snapshot; the supplementary thermal script was executed separately. The `data/` directory remains the frozen app snapshot; reproducing research does not automatically overwrite it. For the older broader methods, see `research/NEFA_external/verify_epc.py` and its `--help`. It is archived for reproducibility, not used in the public app; inspect outputs before publishing. The original previous audit is in `docs/prior_thesis_audit.md`.
