@@ -1,41 +1,43 @@
-# NEFA 2.0 — Geometry-Aware Building Energy Assessment Platform
+# NEFA 3.0 — building performance, explained
 
-Academic companion to Ghazaleh Ghanbari's MSc in Engineering for Building Retrofitting, University of Genova (DICCA). An upgrade of the original Corrected EPC Interpretation Dashboard; not official university software or an EPC/APE certification engine.
+NEFA (Normalized Energy and Floor-Area Framework) is the academic companion to Ghazaleh Ghanbari's MSc thesis in Engineering for Building Retrofitting, University of Genova, DICCA. It compares calculated annual quantities and area-normalized indicators. It is not an official APE/EPC engine, a physical energy simulation, or proof of measured savings.
 
-## Start locally
+## Start here
 
-Python 3.12 or 3.13 recommended. From the extracted repository root:
+Five clear destinations replace the old ten research modules:
+
+- **Home:** guided starting points and research scope.
+- **Building calculator:** editable examples, before/after annual energy and intensity, geometry, carrier carbon and what-if calculations. Advanced equations and common reference area are optional.
+- **La Salle retrofit:** two alternative designs, with performance, geometry, heat transfer, PV, conditional carbon and NZEB numerical checks.
+- **Research evidence:** Manchester indicator disagreement, Milan compactness, and energy/carbon selection including conditional minimax regret.
+- **Methods & downloads:** equations, assessment boundaries, source-cell trace, frozen aggregates, and independent reproduction scripts/logs.
+
+## Run locally
+
+Python 3.11 or 3.12 is recommended for consistent dependency installation.
 
 ```bash
-python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-# macOS/Linux: source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Open the local URL printed by Streamlit. The existing public deployment is https://corrected-epc-app.streamlit.app/ ; this package has NOT been deployed to it.
-
-Ten modules: overview, La Salle, geometry, EPC calculator, Milan, Manchester, energy/carbon, sensitivity, data/downloads, methodology. Select custom building mode for live calculations; external research pages display precomputed aggregates. No raw administrative EPC datasets are required for app startup. S1 and S2 are alternatives. AreaN is an EPC-area proxy; energy/carbon are calculated or reconstructed, not measured.
-
-## Check the release
+Install research/test dependencies and run the test suite:
 
 ```bash
-python -m pip install pytest
+python -m pip install -r requirements-research.txt
 python -m pytest -q
-python scripts/smoke_pages.py
 ```
 
-The actual Streamlit AppTest suite runs when Streamlit is installed. The release environment could not install Streamlit (DNS/network blocked). The pure numerical tests and a stand-in UI smoke run passed. Do not treat the latter as a browser test. See VALIDATION_REPORT.md.
+Deployment entry point remains `app.py`. Keep the `.streamlit/config.toml` file (including the hidden directory). Use [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) to safely update the existing repository. The public website has **not** been updated by this ZIP.
 
-## Reproduce the research offline
+## Scientific synchronization
 
-Keep the original archives and workbooks in a local directory outside the public repository. Install `requirements-research.txt` locally. See DATA_SOURCES.md for file names, URLs and commands. The research scripts are not invoked by Streamlit. Do not commit generated record-level files or raw archives.
+The active V3 snapshot corresponds to the corrected December 2026 thesis. Source workbooks: `before intervent.xlsx`, `first mat intervent.xlsx`, `2nd mat intervent.xlsx`. The original engineering calculations are inputs. The app does not rerun TerMus. Both EPC archives have been recovered in the thesis revision; they are not redistributed. The new logs support the main empirical results. The old 60-candidate synthetic experiment is not an active result. The separately included three-issue recheck is an illustrative diagnostic, not the historical experiment or a raw-data reproduction.
 
-## Update the existing GitHub repository
+To regenerate La Salle aggregate files using the private workbooks:
 
-See DEPLOYMENT_GUIDE.md. Keep the existing branch and `app.py` entry point to retain the deployment URL; no account changes have been performed. Preserve `.streamlit/secrets.toml` outside version control.
+```bash
+python scripts/prepare_lasalle.py /path/to/private/workbooks
+```
 
-## Thesis integration
-
-`docs/Thesis_NEFA_Subsection.tex` is ready to adapt in the original digital-tool subsection, after actual deployment. `docs/architecture.svg` and `.png` document the application architecture, not a screenshot. The original source is preserved in `docs/original_app.py.txt`. The full bibliography is provided as supplied; no new publication metadata audit has been performed.
+To reproduce the EPC research, place the two original archives alongside the scripts in `research/reproduction/` locally and follow that directory's README. Do not commit the archives or workbooks. For version-specific validation and limitations, see `VALIDATION_REPORT.md`. `docs/historical_v2/` is archived, not active research data; its old files must not be used to replace V3 results.
