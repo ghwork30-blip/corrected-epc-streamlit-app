@@ -60,3 +60,39 @@ def sensitivity(a0,a1,e0,r_pct,aref):
     r_pct=float(r_pct)
     if not math.isfinite(r_pct) or r_pct>100:raise ValueError('Reduction must not exceed 100%')
     return comparison(e0,e0*(a1/a0)*(1-r_pct/100),a0,a1,aref)
+
+def carbon_projection(gas_kwh,gas_factor,baseline_grid,retrofit_grids,milestones):
+    """Year-by-year conditional carrier comparison. All grid imports are net of direct PV."""
+    gas=finite(gas_kwh,'annual gas')*finite(gas_factor,'gas factor')
+    grid=finite(baseline_grid,'baseline grid'); refs={str(k):finite(v,'retrofit grid') for k,v in retrofit_grids.items()}
+    points=sorted((int(y),finite(v,'grid factor')) for y,v in milestones.items())
+    if len(points)<2 or len({y for y,_ in points})!=len(points):raise ValueError('Provide at least two distinct milestone years')
+    cumulative={k:0. for k in refs}; result=[]
+    for y in range(points[0][0],points[-1][0]+1):
+        a,fa,b,fb=next((a,fa,b,fb) for (a,fa),(b,fb) in zip(points,points[1:]) if a<=y<=b)
+        f=fa+(y-a)/(b-a)*(fb-fa); base=gas+grid*f
+        row={'year':y,'grid_factor':f,'baseline_kg':base}
+        for k,amount in refs.items():
+            avoided=base-amount*f;cumulative[k]+=avoided/1000
+            row[k+'_annual_kg']=avoided;row[k+'_cumulative_t']=cumulative[k]
+        result.append(row)
+    return result
+
+def interpret_result(result,quantity='annual energy'):
+    """Plain-language description; no claim of real savings."""
+    r=result['intensity_reduction_pct'];s=result['absolute_reduction_pct'];g=result['area_change_pct']
+    if r is None or s is None:
+        return 'Percentage change is undefined because the baseline is zero. Compare the absolute values instead.'
+    if r>1e-9 and s< -1e-9:
+        return f'Intensity improves, but {quantity} increases. The reference-area expansion outweighs the intensity improvement in this accounting comparison.'
+    if r< -1e-9 and s>1e-9:
+        return f'Intensity worsens, but {quantity} decreases. The smaller reference area changes the interpretation.'
+    if abs(s)<=1e-9 and r>1e-9:
+        return f'Intensity improves, but {quantity} is unchanged. This improvement reflects the denominator alone.'
+    if abs(s)<=1e-9 and r< -1e-9:
+        return f'Intensity worsens, but {quantity} is unchanged. This change reflects the denominator alone.'
+    if r>1e-9 and s>1e-9:
+        return f'Both intensity and {quantity} decrease. The difference between the two percentage reductions reflects the change in reference area.'
+    if r< -1e-9 and s< -1e-9:
+        return f'Both intensity and {quantity} increase. A lower value would indicate lower calculated demand or emissions within the same boundary.'
+    return result['classification']+'. Compare the annual and normalized values together.'
