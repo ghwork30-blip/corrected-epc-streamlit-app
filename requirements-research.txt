@@ -1,5 +1,4 @@
 -r requirements.txt
 scipy>=1.11
 numba>=0.60
-openpyxl>=3.1
 pytest>=8

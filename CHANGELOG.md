@@ -1,11 +1,11 @@
-# NEFA 2.0.0 — release changes
+# NEFA 3.0 — corrected thesis and usability redesign
 
-- Preserved the original GitHub archive's app source and README in `docs/`; retained `app.py` entry point, Streamlit/pandas/NumPy/Matplotlib stack and original calculator's project inputs, annual/intensity/fixed-reference comparisons, interpretation, charts and downloads.
-- Replaced unsupported legacy defaults (e.g., 10,197 kWh annual useful heating and 686.2 kg carbon) with source-checked scenario data; added S2 and explicit alternative-scenario semantics.
-- Separated H+DHW total primary energy and reconstructed global non-renewable primary energy. Reported EPC intensity remains distinct from derived metrics.
-- Zero baseline and missing quantities yield undefined percentage changes; invalid areas are rejected. Absolute difference retained when possible. Sign-based classification precedes interpretation; no arbitrary 5% thresholds or claims of real measured improvement.
-- Added ten navigation modules, custom calculation mode, geometry and sensitivity controls, aggregate Milan and Manchester research pages, optional equal-slot selection panel, data provenance and scientific documentation.
-- Reused actual thesis research figures and reran source analyses; no synthetic empirical distributions or unsupported interactive record-level filters. Source data remain outside public repo.
-- Added CSV/JSON and PNG/PDF download support, isolated pure computation engine, tests, research scripts, scientific architecture diagram and thesis-ready LaTeX.
-- Updated .gitignore to allow exactly the packaged aggregate CSV files while keeping raw data and secrets excluded. Updated light scientific theme and dependency constraints.
-- Not implemented: Monte Carlo UI (optional, would require a separately defined uncertainty model); verified percentile ranks (not inferred from quartiles); physical calibration or official certification. No public deployment performed. Actual Streamlit integration tests remain pending because Streamlit could not be installed in this runtime.
+- Replaced ten top-level research modules with five task-oriented sections and a guided homepage.
+- Rebuilt the energy calculator with editable examples, input basis and quantity selectors, plain-language interpretation, fixed reference area, what-if, geometry and carbon-carrier calculations; CSV/JSON downloads.
+- Re-extracted La Salle cached values from the three thesis-authoritative workbook filenames and added source trace, ventilation, HDD diagnostic, NZEB checks, PV and year-by-year carbon scenario. No new native TerMus run.
+- Added the Manchester empirical counterfactual (19.73%, 13.42%, 14.47%, 0%); removed unsupported historical synthetic result from active analysis.
+- Updated grouped Milan OLS coefficient to 0.8174358344 and R² to 0.4656083216; removed obsolete regression coefficients from active JSON.
+- Updated property-bootstrap intervals (6.16–6.54%, 19.55–19.90%) and carbon tie ranges. Removed the undocumented tighter-bounds sensitivity row. Retained all four reproduced minimax results.
+- New charts generated from active tables instead of the old static figures. Previous V2 snapshots preserved as historical documentation; not shown on the V3 site.
+- Included independent reproduction scripts, logs, updated methods, deployment instructions and numerical tests.
+- English-first interface. Full Italian localization is not included in this release.
